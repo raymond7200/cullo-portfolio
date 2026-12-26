@@ -1,8 +1,8 @@
 // EDIT YOUR DETAILS HERE
 const student = {
   name: "Raymond Cullo",
-  tagline: "Building My Future, One Line of Code at a Time.",
-  about: "I am a 3rd-year Information Technology student passionate about technology, programming, and creating innovative digital solutions. I enjoy learning new technologies, developing projects, and improving my skills to become a professional IT developer..",
+  tagline: "Building my future, one line of code at a time.",
+  about: "I am a third-year Information Technology student at Holy Cross of Davao College with a strong interest in programming and emerging technology. I enjoy learning by building, exploring new tools, and developing the skills to create thoughtful digital solutions.",
   email: "raymond.cullo@hcdc.edu.ph",
   skills: [["HTML", 85], ["CSS", 75], ["JavaScript", 65], ["Java", 55]],
   education: [
@@ -11,7 +11,7 @@ const student = {
       program: "Bachelor of Science in Information Technology",
       school: "Holy Cross of Davao College",
       status: "Currently studying",
-      detail: "3rd Year College | 2026-Present"
+      detail: "3rd Year College | 2026–Present"
     },
     {
       level: "Senior High School",
@@ -71,7 +71,6 @@ function make(tag, text, className) {
 document.querySelectorAll("[data-text]").forEach((el) => {
   el.textContent = student[el.dataset.text];
 });
-$("#year").textContent = new Date().getFullYear();
 
 // 2. Skills
 student.skills.forEach(([name, level]) => {
